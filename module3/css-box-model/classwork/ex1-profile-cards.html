@@ -1,9 +1,39 @@
+<!--
+Exercise 1 – Profile Card Styling
+Concept: CSS Selectors
+
+Task:
+A webpage contains multiple profile cards. Apply different styles to elements using element, class, and ID selectors.
+
+Requirements:
+1. Set a background color for the entire page using an element selector.
+2. Give all profile cards a common background color using a class selector.
+3. Change the text color of all profile names using a class selector.
+4. Use an ID selector to give the featured profile a different border.
+5. Apply a different color to all paragraph elements.
+-->
 <!DOCTYPE html>
 <html>
 <head>
     <title>Profile Cards</title>
     <style>
         /* Write your CSS here */
+        body{
+            background-color: lightskyblue;
+        }
+        .profile-card{
+            background-color: lightgreen;
+        }
+
+        .profile-name{
+            color: darkgreen;
+        }
+        #featured{
+            border: 5px solid darkgreen
+        }
+        p{
+            color: darkblue;
+        }
     </style>
 </head>
 <body>
