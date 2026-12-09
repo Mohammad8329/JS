@@ -1,9 +1,53 @@
+<!--
+Homework Exercise 4 – Pricing Plan Comparison
+Concept: box-sizing: content-box and box-sizing: border-box
+
+Task:
+A subscription website offers three different pricing plans. Create three pricing cards and compare how the box-sizing property affects their final dimensions.
+
+Requirements:
+1. Give all three pricing cards the same declared width.
+2. Add equal padding and border thickness to all three cards.
+3. Apply content-box to the Basic plan.
+4. Apply border-box to the Standard plan.
+5. Apply border-box to the Premium plan.
+6. Give each card a different background color.
+7. Make the three cards visually distinguishable.
+8. Add margin between the cards.
+9. Apply border-box to all elements on the page using the universal selector, then override the Basic plan to use content-box.
+-->
 <!DOCTYPE html>
 <html>
 <head>
     <title>Pricing Plans</title>
     <style>
         /* Write your CSS here */
+        *{
+            box-sizing: border-box;
+        }
+        .pricing-card{
+            width: 30rem;
+
+            border: 2px solid;
+            padding: 1rem;
+            margin: 1rem;
+        }
+        .pricing-card.basic{
+            box-sizing: content-box;
+            background-color: lightgreen;
+        }
+        .pricing-card.standard{
+            box-sizing: border-box;
+            background-color: lightblue;
+        }
+        .pricing-card.premium{
+            box-sizing: border-box;
+            background-color: lightgoldenrodyellow;
+        }
+        h3{
+            font-weight: bold;
+        }
+
     </style>
 </head>
 <body>
