@@ -1,9 +1,76 @@
+<!--
+Exercise 7 – Final Mixed Exercise: Build a Product Landing Page
+Concept: All topics covered in this class.
+
+Task:
+Build the CSS for a simple sneaker product landing page. The HTML structure is already provided. Your job is to style the page using the concepts learned in this class.
+
+Requirements:
+1. Use CSS variables for the primary color, secondary color, and page background.
+2. Use element, class, and ID selectors wherever appropriate.
+3. Set the main content width using %.
+4. Use rem for heading font sizes.
+5. Use px for borders and padding.
+6. Use the box model to create properly spaced product cards.
+7. Apply box-sizing: border-box to all elements.
+8. Use inline-block to display the navigation links horizontally.
+9. Use block for elements that should occupy the full available width.
+10. Use vh to give the hero section a minimum height.
+-->
 <!DOCTYPE html>
 <html>
 <head>
     <title>Sneaker Store</title>
     <style>
         /* Write your CSS here */
+        :root{
+            --primary-color: red;
+            --secondary-color: blue;
+            --bg-color: lightgreen;
+        }
+        *{
+            box-sizing: border-box;
+        }
+        .products{
+            width: 80%;
+        }
+        h1{
+            font-size: 3rem;
+        }
+        h2{
+            font-size: 2rem;
+        }
+        h3{
+            font-size: 1rem;
+        }
+        h4{
+            font-size:0.8rem;
+        }
+        body{
+            background-color: var(--bg-color);
+        }
+        .nav-links, .hero, .products{
+            padding: 5px;
+            border: 3px solid darkgreen;
+            margin: 5px;
+            display: block;
+            width: 100%;
+        }
+        a{
+            display: inline-block;
+            border: 2px solid darkgreen;
+            padding:5px;
+        }
+        .product-card{
+            display: inline-block;
+            border: 3px solid darkgreen;
+            margin: 5px 10px;
+            width: 100px;
+
+        }
+        .hero{
+            height: 40vh;
+        }
     </style>
 </head>
 <body>
