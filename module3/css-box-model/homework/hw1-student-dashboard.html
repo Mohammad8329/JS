@@ -1,9 +1,47 @@
+<!--
+Homework Exercise 1 – Student Dashboard
+Concept: CSS Selectors
+
+Task:
+You are designing a student dashboard that displays student information, course details, and account status. Apply different styles to different elements using CSS selectors.
+
+Requirements:
+1. Set a background color for the entire webpage using an element selector.
+2. Use a class selector to style all student information cards with the same background color.
+3. Use a class selector to give all student names the same text color.
+4. Use an ID selector to give the top-performing student's card a different border.
+5. Style all paragraph elements with a common font size and color.
+6. Give the dashboard heading a different text color from the other headings.
+-->
 <!DOCTYPE html>
 <html>
 <head>
     <title>Student Dashboard</title>
     <style>
         /* Write your CSS here */
+        body{
+            background-color: lightskyblue;
+        }
+        .student-card{
+            font-style: italic;
+            padding: 1rem;
+            margin: 1rem;
+            border: 5px solid;
+            background-color: lightgreen;
+        }
+        .student-name{
+            color: darkblue;
+        }
+        #top-performer{
+            border: 5px solid darkblue;
+        }
+        p{
+            font-size: 1.2rem;
+            color: darkgreen;
+        }
+        h1{
+            color: darkred;
+        }
     </style>
 </head>
 <body>
