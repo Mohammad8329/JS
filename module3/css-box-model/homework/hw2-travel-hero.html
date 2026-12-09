@@ -1,9 +1,47 @@
+<!--
+Homework Exercise 2 – Travel Website Hero Section
+Concept: CSS Units (px, rem, %, vw, vh)
+
+Task:
+Create a hero section for a travel website promoting holiday destinations. The layout should use different CSS units to control dimensions, spacing, and typography.
+
+Requirements:
+1. Set the hero section width to 90%.
+2. Set its height using vh so it occupies a large portion of the screen.
+3. Set the main heading's font size using rem.
+4. Set the description's font size using px.
+5. Set the destination information section's width using %.
+6. Use vw for the font size of the small promotional label.
+7. Add padding to the hero section using px.
+8. Give the main heading and description appropriate spacing.
+-->
 <!DOCTYPE html>
 <html>
 <head>
     <title>Explore The World</title>
     <style>
         /* Write your CSS here */
+        .hero{
+            width: 90%;
+            border: 5px solid;
+            height: 90vh;
+            padding: 30px;
+        }
+        h1{
+            font-size: 3rem;
+        }
+        .description{
+            font-size: 20px;
+        }
+        .destination-info{
+            width: 50%;
+        }
+        .tagline{
+            font-size: 2vw;
+        }
+        h1, .description{
+            padding:5px;
+        }
     </style>
 </head>
 <body>
