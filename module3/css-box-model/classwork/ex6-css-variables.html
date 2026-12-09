@@ -1,9 +1,34 @@
+<!--
+Exercise 6 – Website Theme Using CSS Variables
+Concept: CSS Variables
+
+Task:
+Create a simple website section using CSS variables to manage repeated colors and styling values.
+
+Requirements:
+1. Declare a variable for the primary color inside :root.
+2. Declare a variable for the secondary color.
+3. Declare a variable for the page background color.
+4. Use these variables to style the heading, buttons, and cards.
+5. Use the same primary color for multiple elements through the variable.
+6. Change the primary color variable and observe how all connected elements update.
+ -->
 <!DOCTYPE html>
 <html>
 <head>
     <title>CSS Variables</title>
     <style>
         /* Write your CSS here */
+        :root{
+            --primary-color: pink;
+            --secondary-color: blue;
+            --bg-color: green;
+        }
+        .product-card,h1,h2,button{
+            color: var(--primary-color);
+            background-color: var(--bg-color);
+        }
+        
     </style>
 </head>
 <body>
