@@ -1,9 +1,39 @@
+<!--
+Exercise 5 – Navigation Menu
+Concept: display: block, inline, and inline-block
+
+Task:
+A website needs a navigation menu containing links and a collection of category labels. Use different display properties to control how these elements appear.
+
+Requirements:
+1. Make the navigation links appear in one horizontal line using inline or inline-block.
+2. Give each navigation link padding and a background color.
+3. Make the category labels appear next to each other using inline-block.
+4. Give each category label a fixed width and height.
+5. Add spacing between the category labels.
+6. Create a separate notice that takes up the full available width using block.
+-->
 <!DOCTYPE html>
 <html>
 <head>
     <title>Navigation Menu</title>
     <style>
         /* Write your CSS here */
+        a{
+            display: inline-block;
+            padding: 5px;
+            background-color: lightyellow;
+
+        }
+        span{
+            display: inline-block;
+            width: 5rem;
+            height: 10px;
+            padding: 0.5rem 1rem;
+        }
+        .notice{
+            display: block;
+        }
     </style>
 </head>
 <body>
