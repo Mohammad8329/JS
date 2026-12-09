@@ -1,9 +1,40 @@
+<!--
+Exercise 4 – Compare Box Sizing
+Concept: box-sizing: content-box and box-sizing: border-box
+
+Task:
+Two boxes have the same declared width, padding, and border. Observe how their final rendered sizes differ when different box-sizing values are applied.
+
+Requirements:
+1. Give both boxes the same declared width.
+2. Apply equal padding to both boxes.
+3. Apply equal border thickness to both boxes.
+4. Set the first box to content-box.
+5. Set the second box to border-box.
+6. Give both boxes different background colors so they are easy to identify.
+7. Add a heading above each box explaining which sizing model it uses.
+-->
 <!DOCTYPE html>
 <html>
 <head>
     <title>Box Sizing Comparison</title>
     <style>
         /* Write your CSS here */
+        .content-box{
+            box-sizing: content-box;
+            width: 300px;
+            padding: 1rem;
+            border: 2px solid;
+            background-color: lightskyblue;
+        }
+        .border-box{
+            box-sizing: border-box;
+            width: 300px;
+            padding: 1rem;
+            border: 2px solid;
+            background-color: lightgreen;
+        }
+
     </style>
 </head>
 <body>
@@ -15,6 +46,9 @@
         <div class="box-section">
             <h2>Content Box</h2>
             <div class="content-box">
+                <h1>
+                    box-sizing -> content box & declared width -> 300px
+                </h1>
                 Same Width: 300px
             </div>
         </div>
@@ -22,6 +56,9 @@
         <div class="box-section">
             <h2>Border Box</h2>
             <div class="border-box">
+                <h1>
+                    box-sizing -> border box & declared width -> 300px
+                </h1>
                 Same Width: 300px
             </div>
         </div>
