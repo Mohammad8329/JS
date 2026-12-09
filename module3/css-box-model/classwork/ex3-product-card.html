@@ -1,9 +1,40 @@
+<!--
+Exercise 3 – Product Card Box Model
+Concept: Content, Padding, Border, and Margin
+
+Task:
+Style a product card for an online shopping website. Focus on understanding how the box model affects the size and spacing of elements.
+
+Requirements:
+1. Give the product card a fixed width.
+2. Add padding inside the card.
+3. Add a visible border around the card.
+4. Use margin to create space between the card and other page elements.
+5. Add padding and margin to the product title and description.
+6. Give the price a separate border and padding.
+-->
 <!DOCTYPE html>
 <html>
 <head>
     <title>Product Card</title>
     <style>
         /* Write your CSS here */
+        .product-card{
+            width: 10rem;
+            padding: 10px;
+            border: 5px solid;
+            margin: 5px;
+            background-color: lightskyblue;
+
+        }
+        h2,p{
+            margin: 1rem;
+            padding: 0.5rem;
+        }
+        .price{
+            border: 2px solid;
+            padding: 5px;
+        }
     </style>
 </head>
 <body>
