@@ -1,0 +1,64 @@
+<!--
+Classwork Exercise 3 – Changing Flex Direction
+Concept: flex-direction
+
+Task:
+Create a product category section containing four categories. Arrange them horizontally and vertically using different flex directions.
+
+Requirements:
+1. Apply display: flex to the parent container.
+2. Use flex-direction: row to arrange the categories horizontally.
+3. Change it to row-reverse and observe the order.
+4. Change it to column to arrange the categories vertically.
+5. Change it to column-reverse and observe the order.
+6. Observe how the main axis and cross axis change with the direction.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex Direction</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .categories {
+            /* TODO: Apply display: flex and experiment with flex-direction */
+            display: flex;
+            background-color: #e5e7eb;
+            padding: 15px;
+            min-height: 350px;
+            flex-direction: column-reverse;
+        }
+
+        .category {
+            background-color: #16a34a;
+            color: white;
+            padding: 25px;
+            margin: 8px;
+            text-align: center;
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Product Categories</h2>
+
+    <div class="categories">
+        <div class="category">Shoes</div>
+        <div class="category">Clothing</div>
+        <div class="category">Watches</div>
+        <div class="category">Accessories</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

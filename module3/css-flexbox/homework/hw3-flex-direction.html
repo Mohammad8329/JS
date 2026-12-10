@@ -1,0 +1,66 @@
+<!--
+Homework Exercise 3 – Reverse the Item Order
+Concept: flex-direction
+
+Task:
+Create a sequence of five numbered boxes and experiment with all four flex-direction values.
+
+Requirements:
+1. Arrange five boxes using row.
+2. Change the direction to row-reverse.
+3. Change it to column.
+4. Change it to column-reverse.
+5. Observe the order of the items in each direction.
+6. Give the parent enough height and width to make both horizontal and vertical arrangements visible.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex Direction Practice</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .container {
+            /* TODO: Apply display: flex, flex-direction, width, and height */
+            display: flex;
+            background-color: #e5e7eb;
+            padding: 15px;
+            flex-direction: column-reverse;
+            height: 650px;
+        }
+
+        .box {
+            width: 80px;
+            height: 80px;
+            background-color: #7c3aed;
+            color: white;
+            margin: 5px;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Change the Direction</h2>
+
+    <div class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
