@@ -1,0 +1,83 @@
+<!--
+Homework Exercise 5 – Create a Centered Login Card
+Concept: justify-content, align-items
+
+Task:
+Create a login page with a login card positioned in the exact center of the available page area using Flexbox.
+
+Requirements:
+1. Make the main page container occupy the full viewport height.
+2. Apply display: flex.
+3. Use justify-content to center the card along the main axis.
+4. Use align-items to center the card along the cross axis.
+5. Add a heading, email input, password input, and login button inside the card.
+6. Give the login card a fixed width and suitable padding.
+7. Change justify-content and align-items values to observe how the card moves.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Centered Login Page</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .page {
+            /* TODO: Set min-height: 100vh, display: flex, justify-content, and align-items */
+            display: flex;
+            min-height: 100vh;
+            background-color: #dbeafe;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .login-card {
+            width: 350px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page">
+
+        <div class="login-card">
+            <h2>Login</h2>
+
+            <input type="email" placeholder="Enter Email">
+            <input type="password" placeholder="Enter Password">
+
+            <button>Login</button>
+        </div>
+
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

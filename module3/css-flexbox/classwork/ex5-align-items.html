@@ -1,0 +1,79 @@
+<!--
+Classwork Exercise 5 – Aligning Items Along the Cross Axis
+Concept: align-items
+
+Task:
+Create a profile section containing three profile cards. Use align-items to control how the cards are positioned along the cross axis.
+
+Requirements:
+1. Apply display: flex to the parent container.
+2. Give the parent a fixed height.
+3. Give the cards different heights.
+4. Try align-items: flex-start.
+5. Try align-items: flex-end.
+6. Try align-items: center.
+7. Try align-items: stretch.
+8. Observe the difference between justify-content and align-items.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Align Items</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .profiles {
+            /* TODO: Apply display: flex, fixed height, and experiment with align-items */
+            display: flex;
+            background-color: #e5e7eb;
+            padding: 15px;
+            height: 350px;
+            align-items: baseline;
+        }
+
+        .profile {
+            width: 150px;
+            background-color: #ea580c;
+            color: white;
+            padding: 20px;
+            margin: 5px;
+            text-align: center;
+        }
+
+        .profile:nth-child(1) {
+            height: 100px;
+        }
+
+        .profile:nth-child(2) {
+            height: 160px;
+            display: flex;
+            align-items: center;
+        }
+
+        .profile:nth-child(3) {
+            height: 220px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Our Team</h2>
+
+    <div class="profiles">
+        <div class="profile">Alex</div>
+        <div class="profile">John</div>
+        <div class="profile">Sarah</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
