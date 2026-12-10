@@ -1,0 +1,66 @@
+<!--
+Homework Exercise 1 – Create a Navigation Bar
+Concept: display: flex
+
+Task:
+Create a website navigation bar containing a logo and five navigation links.
+
+Requirements:
+1. Arrange all navigation items in a single horizontal row using display: flex.
+2. Give the logo and navigation links different background colors.
+3. Add padding to each item.
+4. Give the navigation bar a background color.
+5. Make sure all items are displayed inside the same parent container.
+6. Observe the difference between the default block layout and the Flexbox layout.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Bar</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .navbar {
+            /* Write your flexbox CSS here */
+            display: flex;
+            background-color: green;
+            padding: 15px;
+        }
+
+        .logo {
+            background-color: blue;
+            color: white;
+            padding: 15px;
+        }
+
+        .nav-item {
+            background-color: grey;
+            color: white;
+            padding: 15px 25px;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">MyWebsite</div>
+        <div class="nav-item">Home</div>
+        <div class="nav-item">About</div>
+        <div class="nav-item">Services</div>
+        <div class="nav-item">Portfolio</div>
+        <div class="nav-item">Contact</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
