@@ -1,0 +1,86 @@
+<!--
+Homework Exercise 2 – Understanding Main Axis and Cross Axis
+Concept: Main Axis, Cross Axis, flex-direction
+
+Task:
+Create two separate containers. One should arrange its items horizontally, while the other should arrange them vertically.
+
+Requirements:
+1. Apply display: flex to both containers.
+2. Use flex-direction: row on the first container.
+3. Use flex-direction: column on the second container.
+4. Give both containers a fixed height and width.
+5. Add three items to each container.
+6. Identify the main axis and cross axis for both containers.
+7. Write the direction of the main axis and cross axis as labels on the webpage.
+8. Observe how changing flex-direction changes both axes.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox Axes</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 25px;
+        }
+
+        .container {
+            /* TODO: Apply display: flex and fixed width & height */
+            display:flex;
+            background-color: #e5e7eb;
+            padding: 15px;
+            margin-bottom: 30px;
+        }
+
+        .row-container {
+            /* TODO: Set flex-direction */
+            flex-direction: row; /*main axis */
+            width: 500px;
+            height: 650px;
+        }
+
+        .column-container {
+            /* TODO: Set flex-direction */
+            flex-direction: column; /*cross axis */
+            width: 500px;
+            height: 650px;
+        }
+
+        .item {
+            background-color: #2563eb;
+            color: white;
+            padding: 20px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Row Direction</h2>
+    <p>Main Axis: left to right | Cross Axis: top to bottom</p>
+
+    <div class="container row-container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+
+    <h2>Column Direction</h2>
+    <p>Main Axis:top to bottom  | Cross Axis:left to right </p>
+
+    <div class="container column-container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
