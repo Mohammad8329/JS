@@ -1,0 +1,104 @@
+<!--
+Homework Exercise 4 – Create Different Header Layouts
+Concept: justify-content
+
+Task:
+Create four separate header sections. Each header should arrange the same three items differently along the main axis.
+
+Requirements:
+1. Create four parent containers.
+2. Apply display: flex to all four containers.
+3. Use justify-content: flex-start in the first container.
+4. Use justify-content: flex-end in the second container.
+5. Use justify-content: center in the third container.
+6. Use justify-content: space-between in the fourth container.
+7. Give every container the same width and height.
+8. Observe how the available horizontal space is distributed.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Justify Content Practice</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .header {
+            /* TODO: Apply display: flex, width, and height */
+            display: flex;
+            background-color: #e5e7eb;
+            padding: 10px;
+            margin-bottom: 20px;
+            width: 600px;
+            height: 100px;
+        }
+
+        .item {
+            background-color: #2563eb;
+            color: white;
+            padding: 15px 25px;
+
+        }
+
+        .header-one {
+            /* TODO: Set justify-content */
+            justify-content: flex-start;
+        }
+
+        .header-two {
+            /* TODO: Set justify-content */
+            justify-content: flex-end;
+        }
+
+        .header-three {
+            /* TODO: Set justify-content */
+            justify-content: center;
+        }
+
+        .header-four {
+            /* TODO: Set justify-content */
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Flex Start</h2>
+    <div class="header header-one">
+        <div class="item">Logo</div>
+        <div class="item">Home</div>
+        <div class="item">Contact</div>
+    </div>
+
+    <h2>Flex End</h2>
+    <div class="header header-two">
+        <div class="item">Logo</div>
+        <div class="item">Home</div>
+        <div class="item">Contact</div>
+    </div>
+
+    <h2>Center</h2>
+    <div class="header header-three">
+        <div class="item">Logo</div>
+        <div class="item">Home</div>
+        <div class="item">Contact</div>
+    </div>
+
+    <h2>Space Between</h2>
+    <div class="header header-four">
+        <div class="item">Logo</div>
+        <div class="item">Home</div>
+        <div class="item">Contact</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

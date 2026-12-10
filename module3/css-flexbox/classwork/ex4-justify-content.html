@@ -1,0 +1,68 @@
+<!--
+Classwork Exercise 4 – Distributing Items Along the Main Axis
+Concept: justify-content
+
+Task:
+Create a header containing a logo and three navigation links. Experiment with different justify-content values to control the horizontal spacing.
+
+Requirements:
+1. Apply display: flex to the header.
+2. Use justify-content: flex-start.
+3. Change it to flex-end.
+4. Try center.
+5. Try space-between.
+6. Try space-around.
+7. Try space-evenly.
+8. Observe how the available space is distributed between and around the items.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Justify Content</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .header {
+            /* TODO: Apply display: flex and experiment with justify-content */
+            display: flex;
+            background-color: #e5e7eb;
+            padding: 20px;
+            min-height: 100px;
+            justify-content: center;
+            justify-content: space-evenly;
+        }
+
+        .item {
+            background-color: #7c3aed;
+            color: white;
+            padding: 15px 25px;
+        }
+
+        .logo {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Website Header</h2>
+
+    <div class="header">
+        <div class="item logo">MyBrand</div>
+        <div class="item">Home</div>
+        <div class="item">Products</div>
+        <div class="item">Contact</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
