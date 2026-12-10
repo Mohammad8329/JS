@@ -1,9 +1,47 @@
+<!--
+Homework Exercise 5 – Restaurant Menu Layout
+Concept: Display Properties – block, inline, and inline-block
+
+Task:
+A restaurant website needs a menu page containing food categories, menu items, and special offers. Arrange the elements using different display properties.
+
+Requirements:
+1. Display the navigation links horizontally using inline-block.
+2. Add padding to each navigation link.
+3. Display the food category labels next to each other using inline-block.
+4. Give each category label a fixed width and height.
+5. Display the special offer message as a block element.
+6. Make each menu item occupy the full available width using block.
+7. Add spacing between menu items and category labels.
+8. Ensure that the navigation links and category labels are visually distinguishable.
+-->
 <!DOCTYPE html>
 <html>
 <head>
     <title>Restaurant Menu</title>
     <style>
         /* Write your CSS here */
+        a{
+            display: inline-block;
+        }
+        span{
+            display: inline-block;
+            width: 7rem;
+            height: 3rem;
+        }
+        .special-offer{
+            display: block;
+        }
+        .menu-item{
+            display: block;
+        }
+        .categories, .menu{
+            margin: 10px;
+        }
+        .categories, .navbar, a, span{
+            border: 3px solid;
+            padding: 3px;
+        }
     </style>
 </head>
 <body>
