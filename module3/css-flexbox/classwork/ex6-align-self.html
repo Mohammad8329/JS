@@ -1,0 +1,81 @@
+<!--
+Classwork Exercise 6 – Aligning an Individual Flex Item
+Concept: align-self
+
+Task:
+Create a team section with four employee cards. Align individual cards differently without changing the alignment of the entire container.
+
+Requirements:
+1. Apply display: flex to the parent.
+2. Set align-items: flex-start on the parent.
+3. Give the parent a fixed height.
+4. Use align-self: flex-end on the second card.
+5. Use align-self: center on the third card.
+6. Use align-self: stretch on the fourth card.
+7. Keep the first card aligned according to the parent's align-items value.
+8. Observe how align-self overrides the parent's alignment for individual items.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Align Self</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .team {
+            /* TODO: Apply display: flex, align-items: flex-start, and fixed height */
+            display: flex;
+            background-color: #e5e7eb;
+            padding: 15px;
+            align-items: flex-start;
+            height: 600px;
+        }
+
+        .member {
+            width: 130px;
+            background-color: #0891b2;
+            color: white;
+            padding: 20px;
+            margin: 5px;
+            text-align: center;
+        }
+
+        .member:nth-child(2) {
+            /* TODO: Apply align-self */
+            align-self: flex-end;
+        }
+
+        .member:nth-child(3) {
+            /* TODO: Apply align-self */
+            align-self: center;
+        }
+
+        .member:nth-child(4) {
+            /* TODO: Apply align-self */
+            align-self: stretch;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Our Team Members</h2>
+
+    <div class="team">
+        <div class="member">Alex</div>
+        <div class="member">John</div>
+        <div class="member">Sarah</div>
+        <div class="member">David</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

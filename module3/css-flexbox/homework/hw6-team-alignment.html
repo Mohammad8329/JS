@@ -1,0 +1,89 @@
+<!--
+Homework Exercise 6 – Align Individual Cards Differently
+Concept: align-items, align-self
+
+Task:
+Create a team member section with five cards. Align the cards differently along the cross axis.
+
+Requirements:
+1. Apply display: flex to the parent.
+2. Set align-items: center on the parent.
+3. Give the parent a fixed height.
+4. Keep the first card aligned according to the parent's alignment.
+5. Set the second card to align-self: flex-start.
+6. Set the third card to align-self: flex-end.
+7. Set the fourth card to align-self: stretch.
+8. Set the fifth card to align-self: center.
+9. Give the cards different heights initially and observe the changes.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team Alignment</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .team {
+            /* TODO: Apply display: flex, align-items: center, and fixed height */
+            display: flex;
+            background-color: #e5e7eb;
+            padding: 15px;
+            align-items: center;
+            height: 600px;
+        }
+
+        .member {
+            width: 130px;
+            background-color: #0891b2;
+            color: white;
+            padding: 20px;
+            margin: 5px;
+            text-align: center;
+
+        }
+
+        .member-two {
+            /* TODO: Apply align-self */
+                        align-self: flex-start;
+        }
+
+        .member-three {
+            /* TODO: Apply align-self */
+            align-self: flex-end;
+        }
+
+        .member-four {
+            /* TODO: Apply align-self */
+            align-self: stretch;
+        }
+
+        .member-five {
+            /* TODO: Apply align-self */
+            align-self: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Meet Our Team</h2>
+
+    <div class="team">
+        <div class="member">Alex</div>
+        <div class="member member-two">John</div>
+        <div class="member member-three">Sarah</div>
+        <div class="member member-four">David</div>
+        <div class="member member-five">Mike</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
