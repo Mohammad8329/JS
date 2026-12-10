@@ -1,9 +1,72 @@
+<!--
+Homework Exercise 7 – Final Mixed Exercise: E-Commerce Landing Page
+Concept: All topics covered in this class.
+
+Task:
+Build the CSS for an e-commerce landing page for a sneaker brand. The HTML structure is already provided. Your goal is to create a polished layout using all the CSS concepts covered in this class.
+
+Requirements:
+1. Declare CSS variables for the primary color, secondary color, background color, and text color.
+2. Use element, class, and ID selectors to style different parts of the page.
+3. Use % to control the width of the main sections.
+4. Use rem for major heading font sizes.
+5. Use px for borders and padding.
+6. Use vh to control the hero section's minimum height.
+7. Use vw for the promotional label's font size.
+8. Use padding, margin, and borders to style the product cards.
+9. Apply box-sizing: border-box to all elements.
+10. Use inline-block to arrange the navigation links horizontally.
+11. Use block for elements that should occupy the full available width.
+12. Use CSS variables wherever a repeated color value is required.
+-->
 <!DOCTYPE html>
 <html>
 <head>
     <title>SoleStreet - Sneaker Store</title>
     <style>
         /* Write your CSS here */
+        :root{
+            --primary-color: lightblue;
+            --secondary-color: lightgreen;
+            --bg-color:lightpink;
+            --text-color: darkblue;
+        }
+        *{
+            box-sizing: border-box;
+        }
+        .navbar, .hero, .products, .product-card, .product-image,a {
+            border: 2px solid;
+            margin: 1rem;
+            padding: 16px;
+        }
+        section{
+            width: 90%;
+            background-color: var(--primary-color);
+            color: var(--text-color);
+        }
+        p{
+            font-size:1.5rem;
+        }
+        .hero{
+            min-height: 50vh;
+        }
+        .promo-label{
+            font-size: 5vw;
+        }
+        a{
+            display: inline-block;
+        }
+        body{
+            background-color: var(--bg-color);
+        }
+        .product-card{
+            background-color: var(--secondary-color);
+        }
+        .footer{
+            display: block;
+        }
+
+
     </style>
 </head>
 <body>
@@ -22,7 +85,6 @@
     </header>
 
     <section class="hero">
-
         <p class="promo-label">NEW SEASON COLLECTION</p>
 
         <h1>Find Your Perfect Pair</h1>
