@@ -1,9 +1,53 @@
+<!--
+Homework Exercise 6 – Personal Portfolio Theme
+Concept: CSS Variables
+
+Task:
+Create a personal portfolio introduction section. Use CSS variables to manage the website's color theme and avoid repeating the same color values throughout your stylesheet.
+
+Requirements:
+1. Declare a primary color variable inside :root.
+2. Declare a secondary color variable inside :root.
+3. Declare a background color variable inside :root.
+4. Declare a text color variable inside :root.
+5. Use these variables to style the header, introduction section, project cards, and buttons.
+6. Use the primary color in multiple places through the same variable.
+7. Use the secondary color for supporting elements.
+8. Change the value of the primary color variable and observe which elements update automatically.
+9. Do not repeatedly write the same color value when a CSS variable can be used.
+-->
 <!DOCTYPE html>
 <html>
 <head>
     <title>My Portfolio</title>
     <style>
         /* Write your CSS here */
+        :root{
+            --primary-color: lightpink;
+            --secondary-color: lightskyblue;
+            --bg-color: lightgreen;
+            --text-color: darkblue;
+        }
+        body{
+            background-color: var(--bg-color);
+        }
+        .header{
+            background-color: var(--primary-color);
+        }
+        .introduction{
+            background-color: var(--secondary-color);
+        }
+        .project-card{
+            background-color: var(--secondary-color);
+        }
+        *{
+            color: var(--text-color);
+        }
+        button{
+            background-color: var(--primary-color);
+        }
+        
+
     </style>
 </head>
 <body>
