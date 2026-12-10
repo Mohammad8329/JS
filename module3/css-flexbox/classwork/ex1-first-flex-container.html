@@ -1,0 +1,60 @@
+<!--
+Exercise 1 – Creating Your First Flex Container
+Concept: display: flex
+
+Task:
+Create a navigation bar containing four items: Home, About, Services, and Contact. Use Flexbox to arrange them in a single row.
+
+Requirements:
+1. Create a parent container with four child elements.
+2. Apply display: flex to the parent container.
+3. Give each child a background color, padding, and some spacing.
+4. Observe how the children are arranged before and after applying display: flex.
+5. Apply a background color to the parent so its boundaries are visible.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>First Flex Container</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .navbar {
+            /* Apply flexbox here */
+            display: flex;
+            background-color: #e5e7eb;
+            padding: 15px;
+            border: 1px solid;
+        }
+
+        .nav-item {
+            background-color: #2563eb;
+            color: white;
+            padding: 15px 25px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>My Navigation Bar</h2>
+
+    <div class="navbar">
+        <div class="nav-item">Home</div>
+        <div class="nav-item">About</div>
+        <div class="nav-item">Services</div>
+        <div class="nav-item">Contact</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
