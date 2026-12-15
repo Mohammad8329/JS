@@ -1,0 +1,80 @@
+<!-- **Task:**
+
+Create a dashboard containing three panels. Control how much available space each panel receives using `flex-grow`.
+
+**Requirements:**
+
+1. Apply `display: flex` to the parent.
+2. Give each panel an initial width.
+3. Set `flex-grow: 1` on the first panel.
+4. Set `flex-grow: 2` on the second panel.
+5. Set `flex-grow: 1` on the third panel.
+6. Observe how the second panel receives twice the available extra space of either other panel.
+7. Change the values and experiment with different growth ratios. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex Grow</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .dashboard {
+            display: flex;
+            width: 100%;
+            background-color: #e5e7eb;
+            padding: 10px;
+            gap: 10px;
+        }
+
+        .panel {
+            width: 150px;
+            padding: 30px;
+            color: white;
+            text-align: center;
+        }
+
+        .panel-one {
+            background-color: #2563eb;
+            /* Apply flex-grow */
+            width: 150px;
+            flex-grow: 1;
+        }
+
+        .panel-two {
+            background-color: #16a34a;
+            /* Apply flex-grow */
+            width: 170px;
+            flex-grow: 2;
+        }
+
+        .panel-three {
+            background-color: #ea580c;
+            /* Apply flex-grow */
+            width: 200px;
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Dashboard Panels</h2>
+
+    <div class="dashboard">
+        <div class="panel panel-one">Panel 1</div>
+        <div class="panel panel-two">Panel 2</div>
+        <div class="panel panel-three">Panel 3</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

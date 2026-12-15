@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Profile Card</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            padding: 30px;
+        }
+
+        /* Default Desktop Styles */
+        .profile-card {
+            width: 450px;
+            margin: auto;
+            padding: 30px;
+            background-color: white;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .profile-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+        }
+
+        .profile-card h2 {
+            font-size: 28px;
+        }
+
+        .profile-card p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Media Query for Mobile Screens (600px and smaller) */
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            .profile-card {
+                width: 100%; /* Takes full width on small screens */
+                padding: 20px;
+            }
+
+            .profile-card img {
+                width: 90px;
+                height: 90px;
+            }
+
+            .profile-card h2 {
+                font-size: 22px;
+            }
+
+            .profile-card p {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="https://picsum.photos/200" alt="Profile">
+        <h2>Rahul Sharma</h2>
+        <h3>Frontend Developer</h3>
+        <p>
+            I enjoy building websites and learning new technologies.
+            I am passionate about frontend development.
+        </p>
+    </div>
+
+</body>
+</html> 

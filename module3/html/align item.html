@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Align Items</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .profiles {
+            /* Apply flexbox and align-items here */
+            display: flex;
+            justify-content: flex-start;
+            
+            height: 650px;
+            background-color: #e5e7eb;
+            padding: 15px;
+        }
+
+        .profile {
+            width: 150px;
+            background-color: #ea580c;
+            color: white;
+            padding: 20px;
+            margin: 5px;
+            text-align: center;
+        }
+
+        .profile:nth-child(1) {
+            height: 100px;
+        }
+
+        .profile:nth-child(2) {
+            height: 160px;
+        }
+
+        .profile:nth-child(3) {
+            height: 220px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Our Team</h2>
+
+    <div class="profiles">
+        <div class="profile">Alex</div>
+        <div class="profile">John</div>
+        <div class="profile">Sarah</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

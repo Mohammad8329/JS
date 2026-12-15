@@ -1,0 +1,68 @@
+<!--
+Homework Exercise 8 – Create a Responsive Gallery
+Concept: flex-wrap
+
+Task:
+Create an image gallery layout using eight cards. The cards should move to new rows when there is insufficient horizontal space.
+
+Requirements:
+1. Apply display: flex to the gallery container.
+2. Give every card a width of 200px.
+3. Initially use flex-wrap: nowrap.
+4. Observe what happens when all cards cannot fit.
+5. Change it to flex-wrap: wrap.
+6. Try flex-wrap: wrap-reverse.
+7. Add some spacing between cards using gap.
+8. Resize the browser window and observe the layout.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Gallery</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .gallery {
+            /* TODO: Apply display: flex, flex-wrap, and gap */
+
+            background-color: #e5e7eb;
+            padding: 20px;
+        }
+
+        .image-card {
+            width: 200px;
+            height: 180px;
+            background-color: #7c3aed;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>My Gallery</h2>
+
+    <div class="gallery">
+        <div class="image-card">Image 1</div>
+        <div class="image-card">Image 2</div>
+        <div class="image-card">Image 3</div>
+        <div class="image-card">Image 4</div>
+        <div class="image-card">Image 5</div>
+        <div class="image-card">Image 6</div>
+        <div class="image-card">Image 7</div>
+        <div class="image-card">Image 8</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

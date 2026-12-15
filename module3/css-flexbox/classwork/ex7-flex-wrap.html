@@ -1,0 +1,70 @@
+<!--
+Classwork Exercise 7 – Handling Items That Do Not Fit
+Concept: flex-wrap
+
+Task:
+Create a product gallery containing eight product cards. Make the layout responsive by allowing cards to move onto the next line when there is insufficient space.
+
+Requirements:
+1. Apply display: flex to the parent container.
+2. Give each card a fixed width.
+3. Initially use flex-wrap: nowrap.
+4. Observe what happens when all cards cannot fit in one row.
+5. Change it to flex-wrap: wrap.
+6. Try flex-wrap: wrap-reverse.
+7. Resize the browser window and observe how the cards behave.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex Wrap</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .gallery {
+            /* TODO: Apply display: flex and experiment with flex-wrap */
+
+            background-color: #e5e7eb;
+            padding: 15px;
+            gap: 15px;
+        }
+
+        .product {
+            width: 180px;
+            height: 150px;
+            background-color: #db2777;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Product Gallery</h2>
+
+    <div class="gallery">
+        <div class="product">Product 1</div>
+        <div class="product">Product 2</div>
+        <div class="product">Product 3</div>
+        <div class="product">Product 4</div>
+        <div class="product">Product 5</div>
+        <div class="product">Product 6</div>
+        <div class="product">Product 7</div>
+        <div class="product">Product 8</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
