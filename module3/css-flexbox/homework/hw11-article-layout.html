@@ -1,0 +1,93 @@
+<!--
+Homework Exercise 11 – Control the Initial Size of Cards
+Concept: flex-basis
+
+Task:
+Create a three-column article layout. Give each column a different initial size using flex-basis.
+
+Requirements:
+1. Apply display: flex to the parent.
+2. Set flex-grow: 0 and flex-shrink: 0 on all columns.
+3. Give the first column flex-basis: 200px.
+4. Give the second column flex-basis: 400px.
+5. Give the third column flex-basis: 250px.
+6. Observe the difference in initial sizes.
+7. Change the parent to flex-direction: column.
+8. Observe how flex-basis now controls the initial size along the vertical main axis.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Article Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .articles {
+            display: flex;
+            flex-direction: column;
+            background-color: #e5e7eb;
+            padding: 15px;
+            gap: 15px;
+        }
+
+        .article {
+            flex-grow: 0;
+            flex-shrink: 0;
+            padding: 25px;
+            color: white;
+            flex-grow: 0;
+            flex-shrink: 0;
+        }
+
+        .article-one {
+            background-color: #2563eb;
+            /* TODO: Apply flex-basis */
+            flex-basis: 200px;
+        }
+
+        .article-two {
+            background-color: #16a34a;
+            /* TODO: Apply flex-basis */
+            flex-basis: 400px;
+        }
+
+        .article-three {
+            background-color: #ea580c;
+            /* TODO: Apply flex-basis */
+            flex-basis: 250px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Latest Articles</h2>
+
+    <div class="articles">
+        <div class="article article-one">
+            <h3>Technology</h3>
+            <p>Technology news and updates.</p>
+        </div>
+
+        <div class="article article-two">
+            <h3>Programming</h3>
+            <p>Programming tutorials and resources.</p>
+        </div>
+
+        <div class="article article-three">
+            <h3>Design</h3>
+            <p>Latest design trends.</p>
+        </div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!--
+Classwork Exercise 10 – Understanding Flex Basis
+Concept: flex-basis
+
+Task:
+Create three pricing plan cards. Use flex-basis to control their initial main-axis sizes.
+
+Requirements:
+1. Apply display: flex to the parent.
+2. Give all cards the same flex-grow and flex-shrink values.
+3. Set the first card's flex-basis to 150px.
+4. Set the second card's flex-basis to 250px.
+5. Set the third card's flex-basis to 350px.
+6. Observe the initial size differences.
+7. Change the flex-direction to column and observe how flex-basis now affects the main-axis size.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex Basis</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .plans {
+            display: flex;
+            flex-direction: column;
+            background-color: #e5e7eb;
+            padding: 15px;
+            gap: 10px;
+        }
+
+        .plan {
+            background-color: #0f766e;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            flex-grow: 1;
+            flex-shrink: 1;
+        }
+
+        .basic {
+            /* TODO: Apply flex-basis */
+            flex-basis: 150px;
+        }
+
+        .standard {
+            /* TODO: Apply flex-basis */
+            flex-basis: 250px;
+        }
+
+        .premium {
+            /* TODO: Apply flex-basis */
+            flex-basis: 350px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Choose Your Plan</h2>
+
+    <div class="plans">
+        <div class="plan basic">Basic</div>
+        <div class="plan standard">Standard</div>
+        <div class="plan premium">Premium</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
