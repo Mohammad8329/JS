@@ -1,0 +1,86 @@
+<!--
+Homework Exercise 9 – Create Unequal Dashboard Columns
+Concept: flex-grow
+
+Task:
+Create a dashboard containing three sections: Sidebar, Main Content, and Notifications.
+
+Requirements:
+1. Apply display: flex to the parent.
+2. Give all three sections an initial width of 150px.
+3. Set the first section's flex-grow to 1.
+4. Set the second section's flex-grow to 3.
+5. Set the third section's flex-grow to 1.
+6. Observe how the available extra space is distributed.
+7. Change the values to 1, 2, and 1.
+8. Try setting one section's flex-grow to 0.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .dashboard {
+            display: flex;
+            width: 100%;
+            min-height: 300px;
+            gap: 15px;
+            background-color: #e5e7eb;
+            padding: 15px;
+        }
+
+        .section {
+            width: 150px;
+            padding: 25px;
+            color: white;
+            text-align: center;
+        }
+
+        .sidebar {
+            background-color: #2563eb;
+            /* TODO: Apply flex-grow */
+            width: 150px;
+            flex-grow: 1;
+        }
+
+        .main-content {
+            background-color: #16a34a;
+            /* TODO: Apply flex-grow */
+            width: 150px;
+            /* flex-grow: 3; */
+            /* flex-grow: 2; */
+            flex-grow: 0;
+        }
+
+        .notifications {
+            background-color: #ea580c;
+            /* TODO: Apply flex-grow */
+            width: 150px;
+            flex-grow:1;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Dashboard</h2>
+
+    <div class="dashboard">
+        <div class="section sidebar">Sidebar</div>
+        <div class="section main-content">Main Content</div>
+        <div class="section notifications">Notifications</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
