@@ -1,0 +1,80 @@
+<!--
+Classwork Exercise 9 – Controlling How Items Shrink
+Concept: flex-shrink
+
+Task:
+Create a row containing three product cards. Experiment with how the cards shrink when the available space becomes smaller than their combined initial sizes.
+
+Requirements:
+1. Apply display: flex to the parent.
+2. Give each card a fixed flex-basis of 300px.
+3. Set flex-shrink: 1 on all three cards.
+4. Give the parent a limited width so the cards need to shrink.
+5. Change the second card's flex-shrink to 0.
+6. Set the third card's flex-shrink to 2.
+7. Observe how different shrink values affect the cards.
+8. Experiment by changing the parent's width.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex Shrink</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .container {
+            display: flex;
+            width: 600px;
+            background-color: #e5e7eb;
+            padding: 10px;
+            gap: 10px;
+        }
+
+        .card {
+            flex-basis: 300px;
+            flex-shrink: 1;
+            padding: 30px;
+            color: white;
+            text-align: center;
+            /* width: 200px; */
+        }
+
+        .card-one {
+            background-color: #7c3aed;
+        }
+
+        .card-two {
+            background-color: #db2777;
+            /* TODO: Change flex-shrink */
+            flex-shrink: 1;
+        }
+
+        .card-three {
+            background-color: #0891b2;
+            /* TODO: Change flex-shrink */
+            flex-shrink: 2;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Product Cards</h2>
+
+    <div class="container">
+        <div class="card card-one">Product 1</div>
+        <div class="card card-two">Product 2</div>
+        <div class="card card-three">Product 3</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

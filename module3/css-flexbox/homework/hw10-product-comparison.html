@@ -1,0 +1,85 @@
+    <!--
+    Homework Exercise 10 – Control How Cards Shrink
+    Concept: flex-shrink
+
+    Task:
+    Create a product comparison section containing four product cards. Control how much each card shrinks when the available space is limited.
+
+    Requirements:
+    1. Apply display: flex to the parent.
+    2. Give each card a flex-basis of 300px.
+    3. Set flex-shrink: 1 on all cards initially.
+    4. Give the parent a fixed width smaller than the combined initial card sizes.
+    5. Set the second card's flex-shrink to 0.
+    6. Set the third card's flex-shrink to 2.
+    7. Keep the fourth card's flex-shrink at 1.
+    8. Observe the differences in card sizes.
+    9. Change the parent's width and experiment again.
+    -->
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Product Comparison</title>
+
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: Arial, sans-serif;
+                padding: 30px;
+            }
+
+            .comparison {
+                display: flex;
+                width: 750px;
+                background-color: #e5e7eb;
+                padding: 15px;
+                gap: 10px;
+            }
+
+            .product {
+                flex-basis: 300px;
+                flex-shrink: 1;
+                padding: 25px;
+                color: white;
+                text-align: center;
+            }
+
+            .product-one {
+                background-color: #2563eb;
+            }
+
+            .product-two {
+                background-color: #16a34a;
+                /* TODO: Change flex-shrink */
+                flex-shrink: 2;
+            }
+
+            .product-three {
+                background-color: #ea580c;
+                /* TODO: Change flex-shrink */
+                flex-shrink: 3;
+            }
+
+            .product-four {
+                background-color: #7c3aed;
+            }
+        </style>
+    </head>
+    <body>
+
+        <h2>Compare Products</h2>
+
+        <div class="comparison">
+            <div class="product product-one">Product 1</div>
+            <div class="product product-two">Product 2</div>
+            <div class="product product-three">Product 3</div>
+            <div class="product product-four">Product 4</div>
+        </div>
+
+        <script>
+        </script>
+    </body>
+    </html>
