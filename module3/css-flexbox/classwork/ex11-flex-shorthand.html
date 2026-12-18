@@ -1,0 +1,80 @@
+<!--
+Classwork Exercise 11 – Using the Flex Shorthand
+Concept: flex shorthand (flex-grow, flex-shrink, flex-basis)
+
+Task:
+Create a three-column content layout. Use the flex shorthand property to control the size and behavior of each column.
+
+Requirements:
+1. Apply display: flex to the parent.
+2. Give the first column flex: 1.
+3. Give the second column flex: 2.
+4. Give the third column flex: 1.
+5. Observe how the available space is distributed.
+6. Replace the shorthand values with three-value combinations.
+7. Use flex: 1 1 200px on one column.
+8. Use flex: 0 0 250px on another column.
+9. Experiment with different values and resize the browser.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex Shorthand</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .layout {
+            display: flex;
+            gap: 15px;
+            background-color: #e5e7eb;
+            padding: 15px;
+        }
+
+        .column {
+            padding: 30px;
+            color: white;
+            text-align: center;
+            min-height: 200px;
+        }
+
+        .column-one {
+            background-color: #2563eb;
+            /* TODO: Apply flex shorthand */
+            flex:1 1 200px;
+        }
+
+        .column-two {
+            background-color: #16a34a;
+            /* TODO: Apply flex shorthand */
+            flex:2;
+        }
+
+        .column-three {
+            background-color: #ea580c;
+            /* TODO: Apply flex shorthand */
+            flex:1;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Content Layout</h2>
+
+    <div class="layout">
+        <div class="column column-one">Sidebar</div>
+        <div class="column column-two">Main Content</div>
+        <div class="column column-three">Advertisement</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
